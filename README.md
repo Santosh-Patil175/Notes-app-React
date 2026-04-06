@@ -3,6 +3,7 @@
 Description
 
 This is a simple Notes App built using React.js that allows users to add and delete notes. Each note consists of a title and detailed description. The app provides a clean and responsive user interface for managing notes.
+
 -------------------------------------------------------------------------------------------------------------------------
 
 Features:
@@ -12,6 +13,7 @@ Add notes with title and description
 Delete notes
 
 Responsive layout using Tailwind CSS
+
 --------------------------------------------------------------------------------------------------------------------------
 
 Tech Stack:
@@ -23,6 +25,7 @@ JavaScript (ES6)
 Tailwind CSS
 
 HTML
+
 -------------------------------------------------------------------------------------------------------------------------
 
 How It Works:
@@ -36,6 +39,7 @@ On submission, the note is added to the notes list.
 Notes are displayed dynamically on the right side.
 
 Each note has a delete button to remove it from the list.
+
 -------------------------------------------------------------------------------------------------------------------------
 
 Future Improvements:
@@ -47,11 +51,13 @@ Store notes in localStorage or database
 Add timestamps
 
 Add search functionality
+
 -------------------------------------------------------------------------------------------------------------------------
 
 GitHub:
 
 https://github.com/Santosh-Patil175/Notes-app-React/tree/feature-notes-app
+
 
 -------------------------------------------------------------------------------------------------------------------------
 
